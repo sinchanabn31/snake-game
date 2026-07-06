@@ -3,6 +3,8 @@
 
 A modern Snake Game built using **HTML, CSS, and JavaScript**. Control the snake, collect food, grow longer, beat your high score, and avoid crashing into the walls or yourself.
 
+**🌐 Live Demo**
+https://sinchanabn31.github.io/snake-game/
 
 ## 🎮 Features
 
